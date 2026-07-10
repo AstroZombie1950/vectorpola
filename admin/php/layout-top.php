@@ -31,7 +31,7 @@ $icons = [
 <!-- ===== Sidebar ===== -->
 <aside class="sidebar" id="sidebar">
 	<div class="sidebar-logo">
-		<span class="logo-plate"><img src="/source/img/logo.webp" alt="Вектор пола" width="830" height="440"></span>
+		<img src="/source/img/logo.svg" alt="Вектор пола" width="140" height="140">
 	</div>
 
 	<nav class="sidebar-nav">

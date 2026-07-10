@@ -46,7 +46,7 @@ $promo   = vp_promo_products(8);     // помеченные галкой «Ак
 	<!-- Предзагрузка LCP-картинки первого экрана -->
 	<link rel="preload" as="image" href="/source/img/hero.webp" fetchpriority="high">
 
-	<link rel="stylesheet" href="/source/css/main.css?v=11">
+	<link rel="stylesheet" href="/source/css/main.css?v=12">
 
 	<?php include $_SERVER['DOCUMENT_ROOT'] . '/source/include/metrika.html'; ?>
 </head>

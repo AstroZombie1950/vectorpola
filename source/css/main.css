@@ -82,19 +82,30 @@ ul { list-style: none; }
 .logo { display: flex; flex-direction: column; line-height: 1; flex-shrink: 0; }
 .logo b { font-size: 22px; font-weight: var(--fw-bold); color: #fff; }
 .logo span { font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: var(--accent); margin-top: 4px; }
-.logo--badge { flex-direction: row; align-items: center; background: #fff; border-radius: 12px; padding: 6px 12px; max-width: 200px; overflow: hidden; } /* потолок ширины: даже при сбое расчёта высоты бейдж не распирает ряд */
-.logo--badge svg { height: 46px; width: auto; display: block; }
-/* Логотип: жёстко фиксируем размер — Safari в flex иногда игнорит height:auto-width и раздувает картинку */
-.logo--badge img {
-	height: 46px;
-	width: 92px;            /* жёсткая ширина (46 × 830/440 ≈ 87 + запас): не берёт натуральный размер при сбое */
-	max-height: 46px;
+/* Логотип-знак (шапка, моб. меню) — без подложки, лежит прямо на тёмном фоне хедера */
+.logo--mark { flex-direction: row; align-items: center; max-width: 60px; overflow: hidden; } /* потолок ширины: даже при сбое расчёта высоты не распирает ряд */
+/* жёстко фиксируем размер — Safari в flex иногда игнорит height:auto-width и раздувает картинку */
+.logo--mark img {
+	height: 44px;
+	width: 44px;             /* знак квадратный (140×140) */
+	max-height: 44px;
 	max-width: 100%;
-	aspect-ratio: 830 / 440;
+	aspect-ratio: 1 / 1;
 	object-fit: contain;
 	display: block;
 	flex-shrink: 0;
 }
+
+/* Слоган рядом с лого в шапке — включается только на широких экранах (см. медиа 1280px) */
+.header-slogan {
+	display: none;
+	position: relative;
+	padding-left: 14px;
+	font-size: 9px; font-weight: var(--fw-bold); letter-spacing: .3px; text-transform: uppercase;
+	line-height: 1.35; color: var(--accent);
+	flex-shrink: 0;
+}
+.header-slogan::before { content: ""; position: absolute; left: 0; top: 1px; bottom: 1px; width: 2px; background: var(--accent); }
 
 .catalog-btn {
 	display: inline-flex; align-items: center; gap: 10px;
@@ -340,7 +351,15 @@ ul { list-style: none; }
 .footer .cols { display: grid; grid-template-columns: 1fr; gap: 32px; }
 .footer h4 { color: #fff; font-size: 14px; letter-spacing: .5px; text-transform: uppercase; margin-bottom: 16px; font-weight: var(--fw-semibold); }
 .footer .desc { font-size: 14px; line-height: 1.7; }
-.footer .logo b { color: #fff; }
+.footer .logo-row { display: flex; align-items: center; gap: 16px; }
+.footer .logo--footer { display: inline-flex; flex-shrink: 0; }
+.footer .logo--footer img { height: 30px; width: auto; display: block; }
+.footer .logo-slogan {
+	position: relative; padding-left: 16px;
+	font-size: 12px; font-weight: var(--fw-bold); letter-spacing: .5px; text-transform: uppercase;
+	line-height: 1.4; color: var(--accent);
+}
+.footer .logo-slogan::before { content: ""; position: absolute; left: 0; top: 1px; bottom: 1px; width: 2px; background: var(--accent); }
 .footer ul li { margin-bottom: 9px; }
 .footer ul a:hover { color: var(--accent); }
 .footer .contact-line { margin-top: 14px; font-size: 14px; line-height: 1.8; }
@@ -416,6 +435,7 @@ body.menu-open { position: fixed; width: 100%; overflow: hidden; }
 }
 
 /* ===== Шапка: скрытие на мобильных ===== */
+@media (min-width: 1280px) { .header-slogan { display: block; } }
 @media (max-width: 1100px) { .header-cta { display: none; } }
 @media (max-width: 900px) {
 	.search { order: 5; flex-basis: 100%; }

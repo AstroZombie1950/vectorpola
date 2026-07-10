@@ -20,10 +20,13 @@
 <!-- ============ ШАПКА: основной ряд ============ -->
 <header class="header">
 	<div class="container">
-		<!-- Логотип -->
-		<a href="/" class="logo logo--badge" aria-label="Вектор пола — главная">
-			<img src="/source/img/logo.webp" alt="Вектор пола" width="830" height="440">
+		<!-- Логотип (только знак, без подложки — фон шапки тёмный) -->
+		<a href="/" class="logo logo--mark" aria-label="Вектор пола — главная">
+			<img src="/source/img/logo.svg" alt="Вектор пола" width="140" height="140">
 		</a>
+
+		<!-- Слоган: только на широких экранах, чтобы не давить поиск -->
+		<span class="header-slogan">Выбери<br>правильное<br>направление</span>
 
 		<!-- Мобильные иконки: WA + корзина (только ≤900px) -->
 		<div class="mob-icons">
@@ -87,8 +90,8 @@
 <!-- ============ МОБИЛЬНОЕ МЕНЮ ============ -->
 <div class="mobile-menu" id="mobileMenu" aria-hidden="true" role="dialog" aria-label="Меню сайта">
 	<div class="mm-head">
-		<a href="/" class="logo logo--badge" aria-label="Вектор пола — главная">
-			<img src="/source/img/logo.webp" alt="Вектор пола" width="830" height="440">
+		<a href="/" class="logo logo--mark" aria-label="Вектор пола — главная">
+			<img src="/source/img/logo.svg" alt="Вектор пола" width="140" height="140">
 		</a>
 		<button class="mm-close" aria-label="Закрыть меню">
 			<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg>

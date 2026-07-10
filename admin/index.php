@@ -20,7 +20,7 @@ if (isLoggedIn()) {
 
 <div class="login-wrap">
 	<div class="login-logo">
-		<img src="/source/img/logo.webp" alt="Вектор пола" width="830" height="440">
+		<img src="/source/img/logo.svg" alt="Вектор пола" width="140" height="140">
 		<span>Панель управления</span>
 	</div>
 

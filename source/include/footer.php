@@ -3,7 +3,10 @@
 	<div class="container">
 		<div class="cols">
 			<div>
-				<a href="/" class="logo"><b>Вектор пола</b><span>напольные покрытия</span></a>
+				<div class="logo-row">
+					<a href="/" class="logo logo--footer" aria-label="Вектор пола — главная"><img src="/source/img/logo-footer.svg" alt="Вектор пола" width="200" height="30"></a>
+					<span class="logo-slogan">Выбери правильное<br>направление</span>
+				</div>
 				<p class="desc" style="margin-top:14px">Магазин напольных покрытий: ламинат, кварцвинил, SPC, паркет, инженерная доска и паркетная доска, плинтусы и сопутствующие материалы.</p>
 				<div class="contact-line">
 					Москва, Волоколамское шоссе 71/13, к. 1, пом. 30Н<br>
